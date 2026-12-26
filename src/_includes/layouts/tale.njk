@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+---
+{% from "partials/macros.njk" import breadcrumbs %}
+{% set current = tales | byKey(tale) %}
+{% set next = tales | byKey(nextTale) %}
+{% set home_nation = nations | byKey(nation) %}
+{{ breadcrumbs([{ label: "Tales", url: "/#stories" }], title) }}
+<div class="wrap">
+<header class="tale-header"><div class="eyebrow">{{ home_nation.name }} · {{ current.genre }}</div><h1>{{ title }}</h1><p class="deck">{{ deck }}</p><div class="tale-meta"><a href="/the-five-nations/{{ nation }}/">{{ home_nation.name }}</a><span>Short fiction</span></div>
+<div class="font-controls" role="group" aria-label="Reading text size"><button type="button" data-reading-size="small" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-reading-size="normal" aria-pressed="true" aria-label="Normal text">A</button><button type="button" data-reading-size="large" aria-pressed="false" aria-label="Larger text">A+</button></div></header>
+<img class="tale-cover" src="/assets/images/{{ tale }}.jpg" alt="{{ current.imageAlt }}">
+<article class="reading" id="reading">
+{{ content | safe }}
+<hr>
+<aside class="reference"><h2>Cast</h2><ul class="reference-list">{% for c in cast %}<li><strong>{{ c.name }}</strong><span>{{ c.role }}</span></li>{% endfor %}</ul></aside>
+<div class="next-read"><h2>Keep exploring</h2><div class="actions"><a class="button alt" href="/the-five-nations/{{ nation }}/">Explore {{ home_nation.name }}</a><a class="button" href="{{ next.url }}">Next tale: {{ next.title }}</a></div></div>
+</article></div>

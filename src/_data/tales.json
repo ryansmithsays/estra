@@ -1,0 +1,20 @@
+[
+  {
+    "key": "champion",
+    "nation": "lyrr",
+    "genre": "Dystopian fiction",
+    "title": "Rise of a Champion",
+    "url": "/tales-from-estra/stories-from-lyrr/rise-of-a-champion/",
+    "imageAlt": "An athlete enters a vast arena lit in Lyrr's green and gold",
+    "summary": "In a nation built on caste, one Root dares to challenge the system in the brutal arena of SPEKOPS."
+  },
+  {
+    "key": "decision",
+    "nation": "xanth",
+    "genre": "Speculative fiction",
+    "title": "Decision Day",
+    "url": "/tales-from-estra/stories-from-xanth/decision-day/",
+    "imageAlt": "A young traveler stands before a glowing sphere in a desert chamber",
+    "summary": "At sixteen, Jamil must choose between the traditions of his homeland and the limitless knowledge of the Process. What will it cost to connect?"
+  }
+]

@@ -1,0 +1,28 @@
+{% macro brand() %}<a class="brand" href="/" aria-label="Planet Estra home"><span class="mark" aria-hidden="true"><i></i></span><span><small>PLANET</small>ESTRA</span></a>{% endmacro %}
+
+{% macro storyCard(tale, nation) %}
+<a class="story" href="{{ tale.url }}"><img src="/assets/images/{{ tale.key }}.jpg" alt="{{ tale.imageAlt }}"><div class="story-content"><span class="tag">{{ nation }} · {{ tale.genre }}</span><h3>{{ tale.title }}</h3><p>{{ tale.summary }}</p><span class="read">Read the story</span></div></a>
+{% endmacro %}
+
+{% macro nationCard(n) %}
+<a class="lore-card" data-nation="{{ n.key }}" href="/the-five-nations/{{ n.key }}/"><img src="/assets/images/{{ n.key }}.jpg" alt="" loading="lazy"><div class="lore-card-content"><div class="eyebrow">{{ n.title }}</div><h3>{{ n.name }}</h3><p>{{ n.card }}</p><span class="read">Explore {{ n.name }}</span></div></a>
+{% endmacro %}
+
+{% macro breadcrumbs(trail, current) %}
+<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> {% for t in trail %}<a href="{{ t.url }}">{{ t.label }}</a> <span aria-hidden="true">/</span> {% endfor %}<span aria-current="page">{{ current }}</span></nav></div>
+{% endmacro %}
+
+{% macro facts(title, items) %}
+<aside class="reference"><h2>{{ title }}</h2><dl>{% for f in items %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}</dl></aside>
+{% endmacro %}
+
+{% macro subnav(nation, current) %}
+<div class="wrap"><nav class="subnav" aria-label="{{ nation.name }} pages">
+{% set self = "/the-five-nations/" + nation.key + "/" %}<a href="{{ self }}"{% if current == self %} aria-current="page"{% endif %}>{{ nation.name }}</a>
+{% for s in nation.subpages %}<a href="{{ s.url }}"{% if current == s.url %} aria-current="page"{% endif %}>{{ s.label }}</a>
+{% endfor %}<a href="/timeline/">History &amp; timeline</a></nav></div>
+{% endmacro %}
+
+{% macro mapFrame(map, mode) %}
+<div class="map-scroll" tabindex="0" role="region" aria-label="Map of Estra"><div class="map-frame" data-map-mode="{{ mode }}"><img src="/assets/map/estra-relief.jpg" alt="Relief map of Estra: Thalass to the west, Valtor north, Lyrr east and Arvan south around an inland sea, with the island of Xanth to the southeast">{% if mode == "detail" %}<img src="/assets/map/city-overlay.svg" class="map-city-overlay" alt="Markers for 29 major cities, listed by nation below">{% endif %}<div class="map-labels">{% for h in map.hotspots %}<a class="map-nation-hotspot" href="/the-five-nations/{{ h.nation }}/" aria-label="Explore {{ h.name }}" title="Explore {{ h.name }}" style="left:{{ h.x }}%;top:{{ h.y }}%"></a>{% endfor %}</div></div></div>
+{% endmacro %}

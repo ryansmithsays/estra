@@ -1,0 +1,1004 @@
+[
+ {
+  "date": "Legend",
+  "nations": [],
+  "event": "Old legends tell of a month without sun",
+  "era": "before"
+ },
+ {
+  "date": "0E −10,000T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Earliest known artifacts",
+  "era": "before"
+ },
+ {
+  "date": "0E −5000T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "First settlements",
+  "era": "before"
+ },
+ {
+  "date": "0E −2000T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Kingdoms and city-states emerge",
+  "era": "before"
+ },
+ {
+  "date": "0E −1000T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The Great War begins and lasts 100 Turns",
+  "era": "before"
+ },
+ {
+  "date": "0E −1000T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "The Lyrr family arrives in the forest",
+  "era": "before"
+ },
+ {
+  "date": "0E −900T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The Accords end the war and create the Summit of Zeniths",
+  "era": "before"
+ },
+ {
+  "date": "0E −800T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Quartz Hills becomes known for blacksmiths and weapons",
+  "era": "before"
+ },
+ {
+  "date": "0E −750T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "The Lyrr family begins to rule the surrounding clans",
+  "era": "before"
+ },
+ {
+  "date": "0E −700T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Garnet Valley expands and plants colonies",
+  "era": "before"
+ },
+ {
+  "date": "0E −500T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Topaz Lake becomes a hub for fishing and trade",
+  "era": "before"
+ },
+ {
+  "date": "0E −500T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "First forest settlements, later Lyrr’s cities",
+  "era": "before"
+ },
+ {
+  "date": "0E −300T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Diamond Mountain builds its mines",
+  "era": "before"
+ },
+ {
+  "date": "0E −250T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "First roads link the settlements",
+  "era": "before"
+ },
+ {
+  "date": "0E −100T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Unrest over inequality in Amethyst Ridge",
+  "era": "before"
+ },
+ {
+  "date": "0E −50T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The druidic order is founded in Emerald Forest",
+  "era": "before"
+ },
+ {
+  "date": "1E 0T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The calendar is introduced",
+  "era": "first"
+ },
+ {
+  "date": "1E 0T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "Valtorian families settle the coast and become the first Thalassians",
+  "era": "first"
+ },
+ {
+  "date": "1E 10T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "The Lyrr family founds the kingdom",
+  "era": "first"
+ },
+ {
+  "date": "1E 42T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "First coastal settlements",
+  "era": "first"
+ },
+ {
+  "date": "1E 100T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The Summit of Zeniths becomes annual",
+  "era": "first"
+ },
+ {
+  "date": "1E 100T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Settlers from Lyrr found Arvan City",
+  "era": "first"
+ },
+ {
+  "date": "1E 120T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The city’s first growth spurt",
+  "era": "first"
+ },
+ {
+  "date": "1E 128T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "The Sylvans take command of the army",
+  "era": "first"
+ },
+ {
+  "date": "1E 150T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Basalt Canyon breaks from Granite Ridge",
+  "era": "first"
+ },
+ {
+  "date": "About 1E 200T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The first great storm. The king of Lyrr sends workers and materials",
+  "era": "first"
+ },
+ {
+  "date": "1E 205T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The city rebuilds with stronger defenses",
+  "era": "first"
+ },
+ {
+  "date": "1E 217T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "The Thalassian language develops",
+  "era": "first"
+ },
+ {
+  "date": "1E 241T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "The last Lyrr king dies without an heir, and the Sylvans take the throne",
+  "era": "first"
+ },
+ {
+  "date": "About 1E 260T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The second storm. The city’s emissary to Lyrr never returns, and the city abolishes caste",
+  "era": "first"
+ },
+ {
+  "date": "1E 270T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The city elects its first leaders",
+  "era": "first"
+ },
+ {
+  "date": "1E 300T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "A marketplace draws traders",
+  "era": "first"
+ },
+ {
+  "date": "1E 300T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Jade Valley becomes a hub for art and trade",
+  "era": "first"
+ },
+ {
+  "date": "1E 400T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Roads and bridges connect the districts",
+  "era": "first"
+ },
+ {
+  "date": "1E 408T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "The Elder–Alder schism creates the tenth family",
+  "era": "first"
+ },
+ {
+  "date": "1E 420T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "First recorded shipbuilding",
+  "era": "first"
+ },
+ {
+  "date": "1E 500T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Obsidian Plateau becomes known for its artisans",
+  "era": "first"
+ },
+ {
+  "date": "1E 520T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "Navigation by stars and currents",
+  "era": "first"
+ },
+ {
+  "date": "1E 580T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "First trade agreements with neighbors",
+  "era": "first"
+ },
+ {
+  "date": "1E 600T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "Art and music schools open in the capital",
+  "era": "first"
+ },
+ {
+  "date": "1E 700T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Arvan City becomes a major trading hub",
+  "era": "first"
+ },
+ {
+  "date": "1E 700T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "The Regent becomes the highest authority",
+  "era": "first"
+ },
+ {
+  "date": "1E 740T",
+  "nations": [
+   "thalass",
+   "valtor"
+  ],
+  "event": "A trade dispute nearly leads to war",
+  "era": "first"
+ },
+ {
+  "date": "1E 745T",
+  "nations": [
+   "valtor",
+   "thalass"
+  ],
+  "event": "A Summit settles the dispute",
+  "era": "first"
+ },
+ {
+  "date": "1E 750T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Golden Forest begins communal farming",
+  "era": "first"
+ },
+ {
+  "date": "1E 790T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "The Council is established",
+  "era": "first"
+ },
+ {
+  "date": "1E 820T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Sandstone Ridge develops irrigation",
+  "era": "first"
+ },
+ {
+  "date": "1E 870T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Gypsum Mesa builds its aqueduct",
+  "era": "first"
+ },
+ {
+  "date": "1E 900T",
+  "nations": [
+   "thalass",
+   "lyrr"
+  ],
+  "event": "Trade routes reach Lyrr",
+  "era": "first"
+ },
+ {
+  "date": "1E 910T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "A Summit confronts banditry and piracy",
+  "era": "first"
+ },
+ {
+  "date": "2E 0T",
+  "nations": [],
+  "event": "The darkness. The sun is gone for a month, and the calendar restarts",
+  "era": "second"
+ },
+ {
+  "date": "2E 0T",
+  "nations": [
+   "xanth"
+  ],
+  "event": "The Otherworlders’ ship crashes",
+  "era": "second"
+ },
+ {
+  "date": "2E 0T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "The Great Flood",
+  "era": "second"
+ },
+ {
+  "date": "Soon after 2E 0T",
+  "nations": [
+   "xanth"
+  ],
+  "event": "Taliyah connects to the Process and becomes the first Individual",
+  "era": "second"
+ },
+ {
+  "date": "2E 16T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "Recovery and growth after the flood",
+  "era": "second"
+ },
+ {
+  "date": "About 2E 30T",
+  "nations": [
+   "xanth"
+  ],
+  "event": "Taliyah returns and founds Neksus at the crash site",
+  "era": "second"
+ },
+ {
+  "date": "2E 45T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The Great Drought begins and lasts 20 Turns",
+  "era": "second"
+ },
+ {
+  "date": "2E 50T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Famine drives a mass migration from Ruby Desert",
+  "era": "second"
+ },
+ {
+  "date": "About 2E 60T",
+  "nations": [
+   "xanth"
+  ],
+  "event": "Those who refuse the Process form the Delegation",
+  "era": "second"
+ },
+ {
+  "date": "2E 92T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "Sustainable fishing methods",
+  "era": "second"
+ },
+ {
+  "date": "About 2E 100T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The Druids revere a figure called The Visitor",
+  "era": "second"
+ },
+ {
+  "date": "2E 135T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Work begins on the canal system",
+  "era": "second"
+ },
+ {
+  "date": "2E 248T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The First Valtorian War",
+  "era": "second"
+ },
+ {
+  "date": "2E 263T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The Treaty of Ridgeview ends it",
+  "era": "second"
+ },
+ {
+  "date": "2E 337T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "Thalass leads Estra in shipbuilding",
+  "era": "second"
+ },
+ {
+  "date": "2E 375T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Earthquake in Jade Valley",
+  "era": "second"
+ },
+ {
+  "date": "2E 453T",
+  "nations": [
+   "thalass",
+   "xanth"
+  ],
+  "event": "Thalassian explorers make contact with Xanth",
+  "era": "second"
+ },
+ {
+  "date": "2E 500T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The printing press arrives",
+  "era": "second"
+ },
+ {
+  "date": "2E 666T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Volcanic eruption in Obsidian Plateau",
+  "era": "second"
+ },
+ {
+  "date": "2E 824T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "A new style of seafaring music and dance",
+  "era": "second"
+ },
+ {
+  "date": "2E 825T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The first university, the Academy of Limestone",
+  "era": "second"
+ },
+ {
+  "date": "2E 900T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "More academies open in Limestone Plateau",
+  "era": "second"
+ },
+ {
+  "date": "About 2E 900T",
+  "nations": [
+   "lyrr",
+   "xanth"
+  ],
+  "event": "Lyrr expels the Xantheans",
+  "era": "second"
+ },
+ {
+  "date": "2E 967T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "Explorers map the southern sea",
+  "era": "second"
+ },
+ {
+  "date": "2E 1000T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "Peace, prosperity and new industry",
+  "era": "second"
+ },
+ {
+  "date": "2E 1057T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Flood in Basalt Canyon",
+  "era": "second"
+ },
+ {
+  "date": "2E 1099T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "Living Sea worship begins",
+  "era": "second"
+ },
+ {
+  "date": "About 2E 1100T",
+  "nations": [
+   "arvan",
+   "lyrr"
+  ],
+  "event": "Contact is rare, and tension grows",
+  "era": "second"
+ },
+ {
+  "date": "2E 1130T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "A third storm leaves the city starving",
+  "era": "second"
+ },
+ {
+  "date": "2E 1130T",
+  "nations": [
+   "arvan",
+   "lyrr"
+  ],
+  "event": "The city sends an envoy, Taren, to ask for food. Lyrr executes him",
+  "era": "second"
+ },
+ {
+  "date": "2E 1130T",
+  "nations": [
+   "arvan",
+   "lyrr"
+  ],
+  "event": "Lyrr destroys Arvan City",
+  "era": "second"
+ },
+ {
+  "date": "2E 1130T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Two brothers, the Wanderers, return from Xanth and begin the uprising",
+  "era": "second"
+ },
+ {
+  "date": "2E 1133T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The Wanderers build a partisan army",
+  "era": "second"
+ },
+ {
+  "date": "2E 1136T",
+  "nations": [
+   "arvan",
+   "lyrr"
+  ],
+  "event": "Fighting spreads, and Lyrr’s Root soldiers desert",
+  "era": "second"
+ },
+ {
+  "date": "2E 1145T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The rebel army grows, and an ambushed convoy arms it",
+  "era": "second"
+ },
+ {
+  "date": "2E 1152T",
+  "nations": [
+   "arvan",
+   "lyrr"
+  ],
+  "event": "The Battle of Broken Shields, at Lyrr’s border",
+  "era": "second"
+ },
+ {
+  "date": "2E 1154T",
+  "nations": [
+   "arvan",
+   "lyrr"
+  ],
+  "event": "With the war at its border, Lyrr signs the Treaty of the Broken Shields. Arvan is independent",
+  "era": "second"
+ },
+ {
+  "date": "2E 1155T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The National Council is formed",
+  "era": "second"
+ },
+ {
+  "date": "2E 1160T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Taren City becomes the capital",
+  "era": "second"
+ },
+ {
+  "date": "2E 1167T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "The Council becomes more representative",
+  "era": "second"
+ },
+ {
+  "date": "2E 1200T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The new nation rebuilds its economy",
+  "era": "second"
+ },
+ {
+  "date": "2E 1200T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "King Tyrus Sylvan introduces sweeping reforms",
+  "era": "second"
+ },
+ {
+  "date": "2E 1230T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The National Council no longer represents a growing people",
+  "era": "second"
+ },
+ {
+  "date": "2E 1234T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Wildfire in Golden Forest",
+  "era": "second"
+ },
+ {
+  "date": "2E 1250T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Protests call for a new form of government",
+  "era": "second"
+ },
+ {
+  "date": "2E 1250T",
+  "nations": [
+   "arvan",
+   "thalass"
+  ],
+  "event": "The two nations open diplomatic relations",
+  "era": "second"
+ },
+ {
+  "date": "2E 1300T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The Constitutional Convention, during an artistic renaissance",
+  "era": "second"
+ },
+ {
+  "date": "2E 1300T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "Troops build up on the borders",
+  "era": "second"
+ },
+ {
+  "date": "2E 1320T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "The Federal Constitution is ratified",
+  "era": "second"
+ },
+ {
+  "date": "2E 1330T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "First federal elections",
+  "era": "second"
+ },
+ {
+  "date": "2E 1350T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Checks and balances are added, and universities open",
+  "era": "second"
+ },
+ {
+  "date": "2E 1350T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Slate Ridge industrializes",
+  "era": "second"
+ },
+ {
+  "date": "2E 1352T",
+  "nations": [
+   "thalass"
+  ],
+  "event": "Technology for deep-sea exploration",
+  "era": "second"
+ },
+ {
+  "date": "2E 1375T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Marble Cliff passes strict protection laws",
+  "era": "second"
+ },
+ {
+  "date": "2E 1380T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Marble Cliff opens its national park",
+  "era": "second"
+ },
+ {
+  "date": "2E 1387T",
+  "nations": [
+   "thalass",
+   "arvan"
+  ],
+  "event": "A fishing dispute is settled by diplomacy",
+  "era": "second"
+ },
+ {
+  "date": "2E 1400T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Taren City becomes a center of trade",
+  "era": "second"
+ },
+ {
+  "date": "2E 1400T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "The economy thrives on new industry",
+  "era": "second"
+ },
+ {
+  "date": "2E 1400T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "The capital moves to Ghoragorod",
+  "era": "second"
+ },
+ {
+  "date": "2E 1425T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Limestone Plateau opens its conservatory",
+  "era": "second"
+ },
+ {
+  "date": "2E 1450T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "New settlements push outward",
+  "era": "second"
+ },
+ {
+  "date": "2E 1450T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Wildfires in Onyx Forest",
+  "era": "second"
+ },
+ {
+  "date": "2E 1472T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Onyx Forest declines",
+  "era": "second"
+ },
+ {
+  "date": "2E 1500T",
+  "nations": [
+   "arvan"
+  ],
+  "event": "Rapid advances in science, medicine and transport",
+  "era": "second"
+ },
+ {
+  "date": "2E 1500T",
+  "nations": [
+   "valtor",
+   "thalass"
+  ],
+  "event": "Obsidian Plateau signs a trade agreement with Thalass",
+  "era": "second"
+ },
+ {
+  "date": "2E 1525T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Drought in Basalt Canyon",
+  "era": "second"
+ },
+ {
+  "date": "2E 1540T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Sandstone Ridge modernizes its irrigation",
+  "era": "second"
+ },
+ {
+  "date": "About 2E 1541T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "Eirik Sylvan is born to King Arvid and his consort, Diandra Hawthorne",
+  "era": "second"
+ },
+ {
+  "date": "About 2E 1555T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "King Arvid dies, and his brother Jarl becomes regent. Eirik blames an Arvan spy",
+  "era": "second"
+ },
+ {
+  "date": "2E 1560T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "Eirik takes the crown over his older brother, Soren",
+  "era": "second"
+ },
+ {
+  "date": "2E 1560T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Labor strike in Slate Ridge",
+  "era": "second"
+ },
+ {
+  "date": "2E 1565T",
+  "nations": [
+   "lyrr"
+  ],
+  "event": "Eirik’s heir, Anders, is born to his consort, Kari Reed",
+  "era": "second"
+ },
+ {
+  "date": "2E 1565T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Earthquakes in Basalt Canyon",
+  "era": "second"
+ },
+ {
+  "date": "2E 1570T",
+  "nations": [
+   "valtor"
+  ],
+  "event": "Epidemic and quarantine in Sandstone Ridge",
+  "era": "second"
+ }
+]

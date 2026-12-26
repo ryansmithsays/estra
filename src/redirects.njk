@@ -1,0 +1,6 @@
+---
+pagination: { data: redirects, size: 1, alias: item }
+permalink: "{{ item.from }}"
+eleventyExcludeFromCollections: true
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Page moved | Planet Estra</title><link rel="canonical" href="{{ item.to }}"><meta http-equiv="refresh" content="0; url={{ item.to }}"></head><body><p>This page has moved. <a href="{{ item.to }}">Go to its new address</a>.</p></body></html>
