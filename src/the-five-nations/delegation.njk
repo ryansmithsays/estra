@@ -12,7 +12,7 @@ facts:
 ---
 {% from "partials/macros.njk" import breadcrumbs, subnav, facts as factsPanel %}
 {{ breadcrumbs([{ label: "World guide", url: "/world/" }, { label: "Xanth", url: "/the-five-nations/xanth/" }], "The Delegation") }}
-<section class="page-hero"><div class="wrap"><div class="page-hero-content"><div class="flag-slot flag-image"><img src="/assets/flags/delegation.svg" alt="Flag of the Delegation: a black half-stadium with a small white circle on a white field"></div><div class="eyebrow">Xanth · The Delegation</div><h1>Preserving the old ways</h1><p>{{ description }}</p></div></div></section>
+<section class="page-hero"><div class="wrap"><div class="page-hero-content"><div class="flag-slot flag-image"><img src="/assets/flags/delegation.webp" alt="Flag of the Delegation: a black half-stadium with a small white circle on a white field"></div><div class="eyebrow">Xanth · The Delegation</div><h1>Preserving the old ways</h1><p>{{ description }}</p></div></div></section>
 {{ subnav(nations | byKey("xanth"), page.url) }}
 <section class="section compact"><div class="wrap intro-layout"><div class="prose"><h2>The Delegation</h2><p>The Delegation is a minority faction within Xanth. Its Circle of Elders offers leadership to people who live outside the Process.</p><h2>Leadership</h2><p>The First Elder represents the group publicly, while the Unifier acts as a liaison with the Process. Eight other elders form the rest of the council.</p><a class="button" href="/tales-from-estra/stories-from-xanth/decision-day/">Read Decision Day</a></div>
 {{ factsPanel("Delegation facts", facts) }}</div></section>

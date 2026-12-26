@@ -12,6 +12,7 @@
     { "label": "Nations", "url": "/world/#nations" },
     { "label": "Monat System", "url": "/world/#system" },
     { "label": "Timeline", "url": "/timeline/" },
-    { "label": "World guide", "url": "/world/" }
+    { "label": "World guide", "url": "/world/" },
+    { "label": "About", "url": "/about/" }
   ]
 }

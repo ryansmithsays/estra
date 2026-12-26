@@ -111,7 +111,12 @@ nav a{white-space:nowrap}
 .map-nation-hotspot{position:absolute;transform:translate(-50%,-50%);width:12%;min-height:44px;border:2px solid transparent;border-radius:4px;pointer-events:auto;display:block}
 .map-nation-hotspot:hover,.map-nation-hotspot:focus-visible{border-color:var(--gold);background:#edb56e15;outline:2px solid var(--gold);outline-offset:1px}
 
-/* Site additions to the V1.1 handoff. */
+/* V1.2: only the detailed map scrolls sideways, and the title fits the smallest phones. */
+.map-panel,.map-panel figure,.map-scroll{min-width:0;max-width:100%}
+.map-scroll{width:100%;overscroll-behavior-inline:contain}
+@media(max-width:375px){.hero h1{font-size:clamp(3.4rem,16vw,6rem)}}
+
+/* Site additions to the V1.2 handoff. */
 [hidden]{display:none!important}
 .reading>h2:first-child{margin-top:0}
 .timeline-era{margin-top:56px}.timeline-era:first-child{margin-top:0}.timeline-era>h2{font-size:clamp(1.8rem,3.3vw,2.8rem)}

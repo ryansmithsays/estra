@@ -28,7 +28,8 @@ for (const file of files) {
     const hit = text.match(pattern);
     if (hit) errors.push(`${file}: ${why}: "${hit[0]}"`);
   }
-  for (const [, url] of html.matchAll(/(?:href|src)="([^"]*)"/g)) {
+  const srcsets = [...html.matchAll(/srcset="([^"]*)"/g)].flatMap(([, set]) => set.split(",").map(s => ["", s.trim().split(" ")[0]]));
+  for (const [, url] of [...html.matchAll(/(?:href|src)="([^"]*)"/g), ...srcsets]) {
     if (/^(https?:|mailto:)/.test(url)) continue;
     if (!url) {
       errors.push(`${file}: empty link or image address`);

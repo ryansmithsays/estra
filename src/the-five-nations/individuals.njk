@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+permalink: /the-five-nations/xanth/xi/
+title: Xanthean Individuals
+description: A society transformed by the connection between minds and the Process.
+nation: xanth
+facts:
+  - { label: Nation, value: Xanth }
+  - { label: Principal city, value: Neksus }
+  - { label: Technology, value: Neural links }
+  - { label: Network, value: The Process }
+---
+{% from "partials/macros.njk" import breadcrumbs, subnav, facts as factsPanel %}
+{{ breadcrumbs([{ label: "World guide", url: "/world/" }, { label: "Xanth", url: "/the-five-nations/xanth/" }], title) }}
+<section class="page-hero"><img class="page-art" src="/assets/images/xanth.jpg" alt=""><div class="wrap"><div class="page-hero-content"><div class="eyebrow">Xanth · The Individuals</div><h1>{{ title }}</h1><p>{{ description }}</p></div></div></section>
+{{ subnav(nations | byKey("xanth"), page.url) }}
+<section class="section compact"><div class="wrap intro-layout"><div class="prose"><h2>The Process</h2><p>Most Xantheans connect to the Process, a network of shared knowledge, through neural links. It gives them instant access to information and sends directives that coordinate their work.</p>
+<h2>Neksus</h2><p>Neksus is the center of the Process and a hub of research and technology. Neural links are made there, and it is where Xantheans are connected.</p>
+<h2>Protocols and obligations</h2><p>Connection brings extraordinary abilities, but it also binds Individuals to the directives of the Process and to protocols, the formal agreements they make with others.</p>
+<p><a href="/the-five-nations/xanth/xd/">Explore the Delegation</a> for another perspective on Xanth.</p>
+<a class="button" href="/tales-from-estra/stories-from-xanth/decision-day/">Read Decision Day</a></div>
+{{ factsPanel("Individual facts", facts) }}</div></section>

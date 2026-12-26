@@ -1,11 +1,14 @@
 {% macro brand() %}<a class="brand" href="/" aria-label="Planet Estra home"><span class="mark" aria-hidden="true"><i></i></span><span><small>PLANET</small>ESTRA</span></a>{% endmacro %}
 
+{# Cards load an 800px copy; sharper screens and larger cards pick the full picture. #}
+{% macro picture(key, alt, sizes) %}<img src="/assets/images/{{ key }}-800.jpg" srcset="/assets/images/{{ key }}-800.jpg 800w, /assets/images/{{ key }}.jpg 1586w" sizes="{{ sizes }}" alt="{{ alt }}" loading="lazy">{% endmacro %}
+
 {% macro storyCard(tale, nation) %}
-<a class="story" href="{{ tale.url }}"><img src="/assets/images/{{ tale.key }}.jpg" alt="{{ tale.imageAlt }}"><div class="story-content"><span class="tag">{{ nation }} · {{ tale.genre }}</span><h3>{{ tale.title }}</h3><p>{{ tale.summary }}</p><span class="read">Read the story</span></div></a>
+<a class="story" href="{{ tale.url }}">{{ picture(tale.key, tale.imageAlt, "(max-width: 720px) 100vw, 50vw") }}<div class="story-content"><span class="tag">{{ nation }} · {{ tale.genre }}</span><h3>{{ tale.title }}</h3><p>{{ tale.summary }}</p><span class="read">Read the story</span></div></a>
 {% endmacro %}
 
 {% macro nationCard(n) %}
-<a class="lore-card" data-nation="{{ n.key }}" href="/the-five-nations/{{ n.key }}/"><img src="/assets/images/{{ n.key }}.jpg" alt="" loading="lazy"><div class="lore-card-content"><div class="eyebrow">{{ n.title }}</div><h3>{{ n.name }}</h3><p>{{ n.card }}</p><span class="read">Explore {{ n.name }}</span></div></a>
+<a class="lore-card" data-nation="{{ n.key }}" href="/the-five-nations/{{ n.key }}/">{{ picture(n.key, "", "(max-width: 720px) 100vw, 33vw") }}<div class="lore-card-content"><div class="eyebrow">{{ n.title }}</div><h3>{{ n.name }}</h3><p>{{ n.card }}</p><span class="read">Explore {{ n.name }}</span></div></a>
 {% endmacro %}
 
 {% macro breadcrumbs(trail, current) %}

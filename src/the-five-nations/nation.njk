@@ -9,7 +9,7 @@ eleventyComputed:
 ---
 {% from "partials/macros.njk" import breadcrumbs, subnav, facts, storyCard, nationCard %}
 {{ breadcrumbs([{ label: "World guide", url: "/world/" }], n.name) }}
-<section class="page-hero"><img class="page-art" src="/assets/images/{{ n.key }}.jpg" alt=""><div class="wrap"><div class="page-hero-content">{% if n.flagAlt %}<div class="flag-slot flag-image"><img src="/assets/flags/{{ n.key }}.svg" alt="{{ n.flagAlt }}"></div>{% endif %}<div class="eyebrow">{{ n.title }}</div><h1>{{ n.name }}</h1><p>{{ n.intro }}</p></div></div></section>
+<section class="page-hero"><img class="page-art" src="/assets/images/{{ n.key }}.jpg" alt=""><div class="wrap"><div class="page-hero-content">{% if n.flagAlt %}<div class="flag-slot flag-image"><img src="/assets/flags/{{ n.key }}.webp" alt="{{ n.flagAlt }}"></div>{% endif %}<div class="eyebrow">{{ n.title }}</div><h1>{{ n.name }}</h1><p>{{ n.intro }}</p></div></div></section>
 {{ subnav(n, page.url) }}
 <section class="section compact"><div class="wrap intro-layout"><div class="prose"><h2>Overview</h2><p>{{ n.overview }}</p>
 {% for s in n.sections %}<h2>{{ s.heading }}</h2><p>{{ s.text }}</p>{% if s.image %}<div class="flag-slot flag-image"><img src="{{ s.image.src }}" alt="{{ s.image.alt }}"></div>{% endif %}{% if s.link %}<a class="button alt" href="{{ s.link.url }}">{{ s.link.label }}</a>{% endif %}{% endfor %}</div>

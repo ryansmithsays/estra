@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+permalink: /the-five-nations/lyrr/lyrr-society/
+title: Life in Lyrr
+description: A kingdom whose social order shapes daily life, privilege and opportunity.
+nation: lyrr
+facts:
+  - { label: Social classes, value: Four }
+  - { label: Ruling houses, value: Ten }
+  - { label: Government, value: Monarchy }
+---
+{% from "partials/macros.njk" import breadcrumbs, subnav, facts as factsPanel %}
+{{ breadcrumbs([{ label: "World guide", url: "/world/" }, { label: "Lyrr", url: "/the-five-nations/lyrr/" }], "Society") }}
+<section class="page-hero"><img class="page-art" src="/assets/images/lyrr.jpg" alt=""><div class="wrap"><div class="page-hero-content"><div class="eyebrow">Lyrr · Society</div><h1>{{ title }}</h1><p>{{ description }}</p></div></div></section>
+{{ subnav(nations | byKey("lyrr"), page.url) }}
+<section class="section compact"><div class="wrap intro-layout"><div class="prose"><h2>Four social classes</h2><p>Lyrr places its major and minor noble families above the Champions and the Roots.</p>
+<h3>Major Families</h3><p>The five major families hold the leading positions in the government and the military.</p>
+<h3>Minor Families</h3><p>The five minor families belong to the ruling class too, but with less power. They manage important parts of the kingdom’s economy and infrastructure.</p>
+<h3>Champions</h3><p>Champion is one of the highest honors a Root can receive. It rewards exceptional bravery or skill in service to Lyrr, and its privileges depend on loyalty to the kingdom.</p>
+<h3>Roots</h3><p>Roots do much of the kingdom’s manual and service work and have little or no say in how it is governed. Many live in communities underground.</p>
+<h2>Culture and daily life</h2><p>Lyrrans value discipline, loyalty and strength, and hold the military in high respect. They also love music, dance and theater, from symphonies and opera to traditional folk dances.</p>
+<p><a href="/tales-from-estra/stories-from-lyrr/rise-of-a-champion/">Read Rise of a Champion</a> for a story set against this social order.</p></div>
+{{ factsPanel("Society facts", facts) }}</div></section>

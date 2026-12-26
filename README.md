@@ -1,6 +1,6 @@
 # Planet Estra
 
-Source for the new [planetestra.com](https://www.planetestra.com/), built with [Eleventy](https://www.11ty.dev/) from the V1.1 design handoff. This repository is public, so keep unpublished story material out of it.
+Source for the new [planetestra.com](https://www.planetestra.com/), built with [Eleventy](https://www.11ty.dev/) from the V1.2 design handoff. This repository is public, so keep unpublished story material out of it.
 
 ## How it's organized
 
@@ -27,10 +27,12 @@ npm run check    # checks links and house style in _site/
 
 - Dates use Epoch and Turn only, with no leading zeros: `2E 1575T`. A Turn is a year. Anything shorter uses ordinary months, days and hours.
 - Flags follow the colors of the original flag files. Do not recolor them to match a page.
+- Each picture in `assets/images/` has a full-size copy and, except `hero` and `system`, an 800px copy (`lyrr-800.jpg`). Replace both together.
+- In Decision Day art, Jamil has a deep brown complexion in every light.
 - Write Xanthean, Ghoragorod and Taliyah.
 
 ## Publishing
 
-Pushing to `main` builds the site and publishes it to the preview address, https://ryansmithsays.github.io/estra/. The preview asks search engines not to list it, because some pages still hold stand-in text and low-resolution artwork. That stops once the site moves to planetestra.com.
+Pushing to `main` builds the site and publishes it to the preview address, https://ryansmithsays.github.io/estra/. The preview asks search engines not to list it, because some pages still hold stand-in text. That stops once the site moves to planetestra.com.
 
 One-time setup: in the repo, **Settings → Pages → Source: GitHub Actions**.

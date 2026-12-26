@@ -79,6 +79,10 @@
       {
         "label": "Government & families",
         "url": "/the-five-nations/lyrr/lyrr-government/"
+      },
+      {
+        "label": "Society",
+        "url": "/the-five-nations/lyrr/lyrr-society/"
       }
     ],
     "sections": [
@@ -122,7 +126,7 @@
         "heading": "Two flags",
         "text": "The Setting Sun, red on navy, is the national flag. The Rising Sun, white on sky blue, represents the Arvan government.",
         "image": {
-          "src": "/assets/flags/arvan-rising-sun.svg",
+          "src": "/assets/flags/arvan-rising-sun.webp",
           "alt": "The Rising Sun flag: a white half sun on sky blue, with a white stripe at the hoist"
         }
       }
@@ -157,6 +161,10 @@
       {
         "label": "The Delegation",
         "url": "/the-five-nations/xanth/xd/"
+      },
+      {
+        "label": "Xanthean Individuals",
+        "url": "/the-five-nations/xanth/xi/"
       }
     ],
     "sections": [
