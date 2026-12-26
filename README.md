@@ -31,4 +31,6 @@ npm run check    # checks links and house style in _site/
 
 ## Publishing
 
-Nothing publishes yet. The pages still hold stand-in text, and most artwork is a low-resolution preview. A deploy step to GitHub Pages will be added for launch.
+Pushing to `main` builds the site and publishes it to the preview address, https://ryansmithsays.github.io/estra/. The preview asks search engines not to list it, because some pages still hold stand-in text and low-resolution artwork. That stops once the site moves to planetestra.com.
+
+One-time setup: in the repo, **Settings → Pages → Source: GitHub Actions**.

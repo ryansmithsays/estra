@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ title }} | {{ site.name }}</title>
 <meta name="description" content="{{ description or site.description }}">
-<link rel="stylesheet" href="/css/estra.css">
+{% if preview %}<meta name="robots" content="noindex">
+{% endif %}<link rel="stylesheet" href="/css/estra.css">
 </head>
 <body{% if nation %} data-nation="{{ nation }}"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>

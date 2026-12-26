@@ -3,6 +3,8 @@ import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 const root = "_site";
+// Set on the github.io preview, where every address starts with /estra/.
+const prefix = process.env.PATH_PREFIX || "/";
 const files = readdirSync(root, { recursive: true }).filter(f => f.endsWith(".html"));
 const errors = [];
 
@@ -15,7 +17,7 @@ const banned = [
 ];
 
 const target = path => {
-  const p = join(root, decodeURIComponent(path));
+  const p = join(root, decodeURIComponent(path.startsWith(prefix) ? path.slice(prefix.length) : path));
   return existsSync(p) && statSync(p).isDirectory() ? join(p, "index.html") : p;
 };
 
