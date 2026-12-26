@@ -1,0 +1,13 @@
+[
+  { "from": "/home/", "to": "/" },
+  { "from": "/estra/", "to": "/world/" },
+  { "from": "/monat-system/", "to": "/world/#system" },
+  { "from": "/tales-from-estra/", "to": "/#stories" },
+  { "from": "/the-five-nations/", "to": "/world/#nations" },
+  { "from": "/the-five-nations/lyrr/lyrr-society/", "to": "/the-five-nations/lyrr/" },
+  { "from": "/the-five-nations/xanth/xi/", "to": "/the-five-nations/xanth/" },
+  { "from": "/the-five-nations/arvan/arvan-government/", "to": "/the-five-nations/arvan/" },
+  { "from": "/the-five-nations/arvan/arvan-history/", "to": "/the-five-nations/arvan/" },
+  { "from": "/the-five-nations/thalass/thalass-government/", "to": "/the-five-nations/thalass/" },
+  { "from": "/the-five-nations/valtor/valtor-government/", "to": "/the-five-nations/valtor/" }
+]

@@ -1,2 +1,34 @@
-# estra
-The website for the world of Estra
+# Planet Estra
+
+Source for the new [planetestra.com](https://www.planetestra.com/), built with [Eleventy](https://www.11ty.dev/) from the V1.1 design handoff. This repository is public, so keep unpublished story material out of it.
+
+## How it's organized
+
+| Path | What it is |
+|---|---|
+| `src/` | Pages (`.njk`) and tales (`.md`) |
+| `src/_data/nations.json` | Every fact and summary about the five nations, used on all pages |
+| `src/_data/timeline.json` | The public timeline |
+| `src/_data/map.json` | City list and the clickable nation names on the map |
+| `src/_data/redirects.json` | Old addresses and where they now lead |
+| `src/_includes/` | Shared page layouts and components |
+| `css/`, `js/`, `assets/` | Styles, scripts, fonts, flags, map and artwork |
+
+## Working on it locally
+
+```
+npm install
+npm start        # live preview at http://localhost:8080
+npm run build    # writes the finished site to _site/
+npm run check    # checks links and house style in _site/
+```
+
+## House style
+
+- Dates use Epoch and Turn only, with no leading zeros: `2E 1575T`. A Turn is a year. Anything shorter uses ordinary months, days and hours.
+- Flags follow the colors of the original flag files. Do not recolor them to match a page.
+- Write Xanthean, Ghoragorod and Taliyah.
+
+## Publishing
+
+Nothing publishes yet. The pages still hold stand-in text, and most artwork is a low-resolution preview. A deploy step to GitHub Pages will be added for launch.

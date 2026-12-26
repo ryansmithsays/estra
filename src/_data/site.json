@@ -1,0 +1,17 @@
+{
+  "name": "Planet Estra",
+  "description": "Read the stories and discover the five nations of Estra.",
+  "nav": [
+    { "label": "Tales", "url": "/#stories" },
+    { "label": "Five Nations", "url": "/world/#nations" },
+    { "label": "The Monat System", "url": "/world/#system" },
+    { "label": "World Guide", "url": "/world/" }
+  ],
+  "footer": [
+    { "label": "Tales", "url": "/#stories" },
+    { "label": "Nations", "url": "/world/#nations" },
+    { "label": "Monat System", "url": "/world/#system" },
+    { "label": "Timeline", "url": "/timeline/" },
+    { "label": "World guide", "url": "/world/" }
+  ]
+}

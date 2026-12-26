@@ -1,0 +1,19 @@
+{% from "partials/macros.njk" import brand %}<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }} | {{ site.name }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<link rel="stylesheet" href="/css/estra.css">
+</head>
+<body{% if nation %} data-nation="{{ nation }}"{% endif %}>
+<a class="skip" href="#main">Skip to content</a>
+<header{% if not home %} class="interior-header"{% endif %}><div class="nav"><div class="wrap nav-inner">{{ brand() }}<button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" class="links" aria-label="Main navigation">{% for l in site.nav %}<a href="{{ l.url }}"{% if l.url == page.url %} aria-current="page"{% endif %}>{{ l.label }}</a>{% endfor %}</nav><a class="button" href="/#stories">Start reading</a></div></div></header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="footer"><div class="wrap foot-inner">{{ brand() }}<div class="footer-links">{% for l in site.footer %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div><small>Planet Estra © 2026</small></div></footer>
+<script src="/js/estra.js" defer></script>
+</body>
+</html>
