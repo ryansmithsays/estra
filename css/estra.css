@@ -113,6 +113,7 @@ nav a{white-space:nowrap}
 
 /* Site additions to the V1.1 handoff. */
 [hidden]{display:none!important}
+.reading>h2:first-child{margin-top:0}
 .timeline-era{margin-top:56px}.timeline-era:first-child{margin-top:0}.timeline-era>h2{font-size:clamp(1.8rem,3.3vw,2.8rem)}
 .dated-event .nations{display:flex;gap:14px;flex-wrap:wrap}
 /* Archivo is wider than the fallback the prototype was drawn with, so the tightest spacing is eased. */
