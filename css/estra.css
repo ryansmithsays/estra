@@ -49,7 +49,7 @@ nav a{white-space:nowrap}
 .subnav a{padding:7px 0}.subnav a:hover,.subnav a[aria-current=page]{text-decoration:underline;text-underline-offset:9px}
 .intro-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(265px,360px);gap:52px;align-items:start}
 .prose{max-width:76ch;overflow-wrap:break-word;}.prose h2,.prose h3{hyphens:auto}.prose h2{font-size:clamp(1.8rem,3.3vw,2.8rem);margin:34px 0 16px}.prose h2:first-child{margin-top:0}.prose h3{font-size:1.45rem;margin:26px 0 12px}.prose p,.prose ul,.prose ol{font-size:1.08rem;color:#d0d8d5;line-height:1.75;margin:0 0 18px}.prose li{margin:0 0 10px}.prose a{color:var(--gold)}
-.side{display:grid;gap:22px}.page-contents ul{list-style:none;margin:0;padding:0}.page-contents a{display:block;padding:8px 0;color:#d0d8d5}.page-contents a:hover{color:var(--gold)}
+.side{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;overflow-wrap:break-word}.page-contents ul{list-style:none;margin:0;padding:0}.page-contents a{display:block;white-space:normal;padding:8px 0;color:#d0d8d5}.page-contents a:hover{color:var(--gold)}
 .prose [id]{scroll-margin-top:100px}.prose .flag-slot{width:160px}.history summary{cursor:pointer;font-weight:700}.history dl{margin-top:14px}.history{margin-bottom:18px}
 .reference{background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--accent);padding:25px}
 .reference h2,.reference h3{font-size:1.55rem;letter-spacing:-.025em;margin-bottom:18px}
@@ -74,7 +74,7 @@ nav a{white-space:nowrap}
 .wrap{width:calc(100% - 36px)}.page-hero{min-height:300px}.page-hero-content{padding:25px 0 33px}.page-hero:before{background:linear-gradient(90deg,#070d10ed,#0b1419a8),linear-gradient(0deg,#090f12e3,transparent)}
 .intro-layout,.grid2,.nation-grid{grid-template-columns:minmax(0,1fr);gap:22px}.intro-layout .side{order:-1}.reference{padding:20px}.subnav{gap:20px}.dated-event{grid-template-columns:1fr;gap:8px;padding:23px 0}.tale-header{padding:28px 0 18px}.tale-cover{aspect-ratio:1.65}.reading{padding:28px 0 44px}.reading p,.reading li{font-size:1.13rem;line-height:1.76}.reading[data-size=large] p{font-size:1.3rem}.section.compact{padding:42px 0}.nation-tab strong{font-size:.84rem}.meta span,.story .tag{font-size:.8rem}.hero-bottom .wrap{flex-wrap:wrap}.hero .actions .button{padding:13px 19px}
 }
-@media(max-width:375px){.page-hero h1{font-size:2.9rem}.hero h1{font-size:clamp(4rem,17vw,6rem)}.hero .lead{font-size:1.05rem}.hero{min-height:690px}}
+@media(max-width:375px){.hero h1{font-size:clamp(4rem,17vw,6rem)}.hero .lead{font-size:1.05rem}.hero{min-height:690px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
 .page-hero{border-bottom:4px solid var(--nation-secondary)}
@@ -126,3 +126,4 @@ nav a{white-space:nowrap}
 h1,h2,h3{letter-spacing:-.03em;word-spacing:.06em}
 .hero h1{letter-spacing:-.055em}
 .timeline .dated-event{padding:20px 0}.timeline .dated-event h3{font-size:1.3rem;letter-spacing:-.015em}
+@media(max-width:375px){.page-hero h1{font-size:2.7rem}}
