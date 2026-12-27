@@ -424,6 +424,12 @@
  },
  {
   "date": "Soon after 2E 0T",
+  "nations": [],
+  "event": "A worldwide famine follows the month without sun",
+  "era": "second"
+ },
+ {
+  "date": "Soon after 2E 0T",
   "nations": [
    "xanth"
   ],
