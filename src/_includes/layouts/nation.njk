@@ -1,6 +1,7 @@
 ---
 layout: layouts/base.njk
 eleventyComputed:
+  image: "/assets/images/{{ parent or nation }}.jpg"
   title: "{% if title %}{{ title }}{% else %}{{ (nations | byKey(nation)).name }}{% endif %}"
   description: "{% if description %}{{ description }}{% else %}{{ (nations | byKey(nation)).intro }}{% endif %}"
 ---

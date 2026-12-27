@@ -1,5 +1,7 @@
 ---
 layout: layouts/base.njk
+eleventyComputed:
+  image: "/assets/images/{{ tale }}.jpg"
 ---
 {% from "partials/macros.njk" import breadcrumbs %}
 {% set current = tales | byKey(tale) %}

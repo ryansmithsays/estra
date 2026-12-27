@@ -1,0 +1,43 @@
+---
+layout: layouts/base.njk
+permalink: /monat-system/
+title: The Monat System
+description: Two suns, four planets and three guardians, and the story Estrans tell about how they came to be.
+image: /assets/images/system.jpg
+sections:
+  - { id: stars, text: The two stars }
+  - { id: planets, text: The four planets }
+  - { id: trinex, text: The Trinex }
+  - { id: darkness, text: The darkness }
+  - { id: myth, text: The myth of Monat and Dyat }
+facts:
+  - { label: Stars, value: Monat and Dyat }
+  - { label: Planets, value: "Zalur, Nirix, Sylphar and Estra" }
+  - { label: Trinex, value: "Barryn, Bulwar and Shelt" }
+  - { label: Largest planet, value: Zalur }
+---
+{% from "partials/macros.njk" import breadcrumbs, contents, facts as factsPanel %}
+{{ breadcrumbs([{ label: "World guide", url: "/world/" }], title) }}
+<section class="page-hero"><img class="page-art" src="{{ image }}" alt=""><div class="wrap"><div class="page-hero-content"><div class="eyebrow">Beyond the horizon</div><h1>{{ title }}</h1><p>{{ description }}</p></div></div></section>
+{{ contents(sections) }}
+<section class="section compact"><div class="wrap intro-layout"><div class="prose">
+<p>The Monat system is a binary: two stars, Monat and Dyat, with four planets and three large objects called the Trinex. Its largest planet, Zalur, dominates the system. <a href="/world/">Estra</a> is its jewel, the planet that supports life.</p>
+<h2 id="stars">The two stars</h2>
+<h3>Monat</h3><p>Monat is the larger of the two stars, a yellow dwarf, warm and nurturing. It has a surface temperature of around 5,500 degrees Celsius and a diameter of approximately 1.5 million kilometers.</p>
+<h3>Dyat</h3><p>Dyat is a red dwarf, smaller than Monat, with a surface temperature of around 3,000 degrees Celsius and a diameter of approximately 500,000 kilometers. Estrans can see it in their sky, and they have always feared it.</p>
+<h2 id="planets">The four planets</h2>
+<h3>Zalur</h3><p>Zalur is the largest planet in the system, a gas giant with a diameter of approximately 143,000 kilometers. It has a thick atmosphere, mainly of hydrogen and helium, and is surrounded by a system of rings.</p>
+<h3>Nirix</h3><p>Nirix is a rocky planet about the same size as Estra, with a diameter of approximately 12,700 kilometers. Estrans credit it with keeping the other planets in their places.</p>
+<h3>Sylphar</h3><p>Sylphar is a small, rocky planet with a fast orbit around Monat. It has a diameter of approximately 3,500 kilometers.</p>
+<h3>Estra</h3><p>Estra is a rocky planet with a diameter of approximately 12,700 kilometers, home to a wide variety of life. It orbits at a safe distance from Monat.</p>
+<h2 id="trinex">The Trinex</h2><p>The Trinex are three large objects that orbit Dyat. Their names are Barryn, Bulwar and Shelt, and their stable orbits shield Estra from the red star.</p>
+<h2 id="darkness">The darkness</h2><p>Estra has gone dark for a month before. Estrans say the planets line up and block the light of Monat. The last time it happened, they restarted the calendar. Nobody knows when it will happen next.</p>
+<h2 id="myth">The myth of Monat and Dyat</h2><p>The myth of Monat and Dyat has been passed down for generations. Many parents tell it to their children to explain the creation of their world and the stars above. Whether heard as fiction or held as a belief, it is a treasured part of Estra’s heritage.</p>
+<blockquote>
+<p>In the beginning, there were two stars, Monat and Dyat, orbiting one another in a grand dance of light and heat. Monat was a gentle star, warm and nurturing, while Dyat was fierce and unyielding, blazing with a heat that could scorch anything that came too close.</p>
+<p>Monat yearned to create balance in the system, to bring life to the empty space around them. And so Monat formed four children, each unique in its own way, to orbit and balance the system. The first child, Zalur, was large and mighty, filling the space around it with its great presence. The second child, Nirix, was small and nimble, darting around the other children to keep them in line. The third child, Sylphar, was quick and unpredictable, flitting around the edges of the system like a mischievous sprite. And the fourth child was Estra, the jewel of the system, a planet full of life and beauty.</p>
+<p>But Estra was not safe in this system, for Dyat’s fierce heat threatened to scorch the planet and destroy all life upon it. And so Monat formed the Trinex, three great guardians to shield Estra from Dyat’s wrath. Barryn, Bulwar and Shelt were their names, and they orbited Dyat, watching and waiting for the moment when Estra needed their protection.</p>
+<p>But the other children of Monat were jealous of Estra’s life and beauty, and they conspired to blot out the light of Monat, hoping to kill the life on Estra. And so Estra must endure this trial, surviving the darkness and the cold until the light of Monat returns.</p>
+<p>And so it has been for eons, the dance of Monat and Dyat, the balance of the children, and the guardianship of the Trinex, all working together to sustain life in this perilous binary system. And in the end, it is the resilience of life that triumphs, a testament to the beauty and strength of the universe.</p>
+</blockquote></div>
+{{ factsPanel("System facts", facts) }}</div></section>

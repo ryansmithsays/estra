@@ -6,7 +6,13 @@
 <title>{{ title }} | {{ site.name }}</title>
 <meta name="description" content="{{ description or site.description }}">
 {% if preview %}<meta name="robots" content="noindex">
-{% endif %}<link rel="stylesheet" href="/css/estra.css">
+{% elif page.url %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% endif %}<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:image" content="{{ site.url }}{{ image or "/assets/images/hero.jpg" }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/estra.css">
 </head>
 <body{% if nation %} data-nation="{{ nation }}"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>

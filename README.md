@@ -34,6 +34,8 @@ npm run check    # checks links and house style in _site/
 
 ## Publishing
 
+`site.url` in `src/_data/site.json` is the public address, used for canonical links, the sitemap and link previews.
+
 Pushing to `main` builds the site and publishes it to the preview address, https://ryansmithsays.github.io/estra/. The preview asks search engines not to list it. That stops once the site moves to planetestra.com.
 
 One-time setup: in the repo, **Settings → Pages → Source: GitHub Actions**.

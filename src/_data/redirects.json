@@ -1,7 +1,6 @@
 [
   { "from": "/home/", "to": "/" },
   { "from": "/estra/", "to": "/world/" },
-  { "from": "/monat-system/", "to": "/world/#system" },
   { "from": "/tales-from-estra/", "to": "/#stories" },
   { "from": "/the-five-nations/", "to": "/world/#nations" }
 ]
