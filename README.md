@@ -1,6 +1,6 @@
 # Planet Estra
 
-Source for the new [planetestra.com](https://www.planetestra.com/), built with [Eleventy](https://www.11ty.dev/) from the V1.2 design handoff. This repository is public, so keep unpublished story material out of it.
+Source for [planetestra.com](https://www.planetestra.com/), built with [Eleventy](https://www.11ty.dev/) from the V1.2 design handoff. This repository is public, so keep unpublished story material out of it.
 
 ## How it's organized
 
@@ -36,6 +36,4 @@ npm run check    # checks links and house style in _site/
 
 `site.url` in `src/_data/site.json` is the public address, used for canonical links, the sitemap and link previews.
 
-Pushing to `main` builds the site and publishes it to the preview address, https://ryansmithsays.github.io/estra/. The preview asks search engines not to list it. That stops once the site moves to planetestra.com.
-
-One-time setup: in the repo, **Settings → Pages → Source: GitHub Actions**.
+Pushing to `main` builds the site and publishes it straight to https://www.planetestra.com/. The domain's DNS is at Porkbun and the custom domain is set in **Settings → Pages**. There is no separate preview, so check changes locally first.
