@@ -4,15 +4,16 @@ permalink: /timeline/
 title: Timeline
 description: A record of events across Estra, from the first settlements to the present.
 eras:
-  - { key: before, name: Before the calendar }
-  - { key: first, name: The first epoch }
-  - { key: second, name: The second epoch }
+  - { key: before, id: before, text: Before the calendar }
+  - { key: first, id: first-epoch, text: The first epoch }
+  - { key: second, id: second-epoch, text: The second epoch }
 ---
-{% from "partials/macros.njk" import breadcrumbs %}
+{% from "partials/macros.njk" import breadcrumbs, contents %}
 {{ breadcrumbs([{ label: "World guide", url: "/world/" }], title) }}
 <section class="page-hero"><img class="page-art" src="/assets/images/system.jpg" alt=""><div class="wrap"><div class="page-hero-content"><div class="eyebrow">Estran history</div><h1>Timeline</h1><p>{{ description }} The present is 2E 1575T.</p></div></div></section>
+{{ contents(eras) }}
 <section class="section compact"><div class="wrap"><div class="timeline">
-{% for era in eras %}<section class="timeline-era"><h2>{{ era.name }}</h2>
+{% for era in eras %}<section class="timeline-era"><h2 id="{{ era.id }}">{{ era.text }}</h2>
 {% for e in timeline %}{% if e.era == era.key %}<article class="dated-event"><div class="date">{{ e.date }}</div><div><h3>{{ e.event }}</h3>{% if e.nations.length %}<div class="nations">{% for k in e.nations %}<a href="/the-five-nations/{{ k }}/">{{ k | capitalize }}</a>{% endfor %}</div>{% endif %}</div></article>
 {% endif %}{% endfor %}</section>
 {% endfor %}</div></div></section>

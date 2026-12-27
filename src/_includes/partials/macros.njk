@@ -29,3 +29,9 @@
 {% macro mapFrame(map, mode) %}
 <div class="map-scroll" tabindex="0" role="region" aria-label="Map of Estra"><div class="map-frame" data-map-mode="{{ mode }}"><img src="/assets/map/estra-relief.jpg" alt="Relief map of Estra: Thalass to the west, Valtor north, Lyrr east and Arvan south around an inland sea, with the island of Xanth to the southeast">{% if mode == "detail" %}<img src="/assets/map/city-overlay.svg" class="map-city-overlay" alt="Markers for 29 major cities, listed by nation below">{% endif %}<div class="map-labels">{% for h in map.hotspots %}<a class="map-nation-hotspot" href="/the-five-nations/{{ h.nation }}/" aria-label="Explore {{ h.name }}" title="Explore {{ h.name }}" style="left:{{ h.x }}%;top:{{ h.y }}%"></a>{% endfor %}</div></div></div>
 {% endmacro %}
+
+{# Section links under the page header, and a bar that follows the reader once those links scroll away. #}
+{% macro contents(sections) %}
+<nav class="contents" aria-labelledby="contents-title"><div class="wrap"><h2 id="contents-title">On this page</h2><ul>{% for s in sections %}<li><a href="#{{ s.id }}">{{ s.text | safe }}</a></li>{% endfor %}</ul></div></nav>
+<nav class="jump-bar" aria-label="Jump to a section" hidden><div class="wrap"><details><summary><span>On this page:</span> <strong data-current-section>{{ sections[0].text | safe }}</strong></summary><ul>{% for s in sections %}<li><a href="#{{ s.id }}">{{ s.text | safe }}</a></li>{% endfor %}</ul></details><a href="#">Back to top</a></div></nav>
+{% endmacro %}

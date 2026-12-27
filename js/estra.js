@@ -48,3 +48,33 @@ sizes.forEach(b => b.addEventListener('click', () => {
   if (reader) reader.dataset.size = b.dataset.readingSize;
   sizes.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
 }));
+
+// Section links that follow the reader down long pages
+const contents = document.querySelector('.contents');
+const jumpBar = document.querySelector('.jump-bar');
+if (contents && jumpBar) {
+  const list = jumpBar.querySelector('details');
+  const links = [...list.querySelectorAll('a')];
+  const headings = links.map(a => document.getElementById(a.hash.slice(1)));
+  const current = jumpBar.querySelector('[data-current-section]');
+  const update = () => {
+    jumpBar.hidden = contents.getBoundingClientRect().bottom > 0;
+    if (jumpBar.hidden) list.open = false;
+    // The last section can be too short to reach the top of the window.
+    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    const i = atEnd ? links.length - 1 : Math.max(0, headings.findLastIndex(h => h.getBoundingClientRect().top < 120));
+    current.textContent = links[i].textContent;
+    links.forEach((a, k) => k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  };
+  addEventListener('scroll', update, { passive: true });
+  addEventListener('resize', update);
+  update();
+  links.forEach(a => a.addEventListener('click', () => { list.open = false; }));
+  document.addEventListener('click', e => { if (!jumpBar.contains(e.target)) list.open = false; });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && list.open) {
+      list.open = false;
+      list.querySelector('summary').focus();
+    }
+  });
+}

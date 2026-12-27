@@ -5,15 +5,15 @@ eleventyComputed:
   description: "{% if description %}{{ description }}{% else %}{{ (nations | byKey(nation)).intro }}{% endif %}"
 ---
 {# A nation's main page, or one of its subpages (which set `crumb`). #}
-{% from "partials/macros.njk" import breadcrumbs, subnav, facts as factsPanel, storyCard, nationCard %}
+{% from "partials/macros.njk" import breadcrumbs, subnav, facts as factsPanel, contents, storyCard, nationCard %}
 {% set n = nations | byKey(parent or nation) %}
 {% set home = "/the-five-nations/" + n.key + "/" %}
 {% if crumb %}{{ breadcrumbs([{ label: "World guide", url: "/world/" }, { label: n.name, url: home }], crumb) }}{% else %}{{ breadcrumbs([{ label: "World guide", url: "/world/" }], n.name) }}{% endif %}
 {% if not crumb and n.flagAlt %}{% set flag = n.key %}{% set flagAlt = n.flagAlt %}{% endif %}
 <section class="page-hero">{% if nation != "delegation" %}<img class="page-art" src="/assets/images/{{ n.key }}.jpg" alt="">{% endif %}<div class="wrap"><div class="page-hero-content">{% if flag %}<div class="flag-slot flag-image"><img src="/assets/flags/{{ flag }}.webp" alt="{{ flagAlt }}"></div>{% endif %}<div class="eyebrow">{{ eyebrow or n.title }}</div><h1>{{ heading or title }}</h1><p>{{ description }}</p></div></div></section>
 {{ subnav(n, page.url) }}
+{{ contents(content | headings) }}
 <section class="section compact"><div class="wrap intro-layout"><div class="prose">{{ content | safe }}</div>
-<div class="side">{{ factsPanel((crumb or n.name) + " facts", facts or n.facts) }}
-<nav class="reference page-contents" aria-labelledby="contents"><h2 id="contents">On this page</h2><ul>{% for h in content | headings %}<li><a href="#{{ h.id }}">{{ h.text | safe }}</a></li>{% endfor %}</ul></nav></div></div></section>
+{{ factsPanel((crumb or n.name) + " facts", facts or n.facts) }}</div></section>
 {% if not crumb %}{% for t in tales %}{% if t.nation == n.key %}<section class="section world"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Tales from {{ n.name }}</div><h2>Meet its people.</h2></div></div><div class="stories">{{ storyCard(t, n.name) }}</div></div></section>{% endif %}{% endfor %}
 <section class="section compact"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Explore more</div><h2>Other nations.</h2></div></div><div class="nation-grid">{% for o in nations %}{% if o.key != n.key %}{{ nationCard(o) }}{% endif %}{% endfor %}</div></div></section>{% endif %}
