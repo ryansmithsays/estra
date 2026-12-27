@@ -8,22 +8,43 @@
     "description": "A civilization forged by the sea. Advanced shipbuilders, master navigators and tight-knit port communities make Thalass a maritime powerhouse.",
     "card": "Coastal ports, skilled navigators and a maritime tradition connect a nation shaped by the sea.",
     "intro": "Coastal ports, skilled navigators and a maritime tradition connect a nation shaped by the sea.",
-    "overview": "A coastal nation whose economy and cultural life revolve around the sea. Shipbuilding, fishing and navigation shape its communities.",
     "facts": [
+      {
+        "label": "Capital",
+        "value": "Seabridge"
+      },
+      {
+        "label": "Population",
+        "value": "500 million"
+      },
+      {
+        "label": "Regent of the Sea",
+        "value": "Jaxon Seabreeze"
+      },
+      {
+        "label": "Government",
+        "value": "Elected Governing Council"
+      },
       {
         "label": "Landscape",
         "value": "Coastal waters"
       },
       {
-        "label": "Identity",
-        "value": "Trade and seafaring"
+        "label": "Main religion",
+        "value": "Living Sea worship"
       },
       {
-        "label": "Government / society",
-        "value": "Governing council chaired by the Regent of the Sea"
+        "label": "National sport",
+        "value": "Raidwater"
       }
     ],
-    "flagAlt": "Flag of Thalass: blue, green and white bands with six white pearls"
+    "flagAlt": "Flag of Thalass: blue, green and white bands with six white pearls",
+    "subpages": [
+      {
+        "label": "Government",
+        "url": "/the-five-nations/thalass/thalass-government/"
+      }
+    ]
   },
   {
     "key": "valtor",
@@ -34,22 +55,39 @@
     "description": "High in the greatest mountain ranges of Estra, autonomous Zeniths lead communities shaped by harsh terrain, independence and a profound connection to nature.",
     "card": "Independent mountain settlements are shaped by rugged terrain, self-sufficiency and a close connection to nature.",
     "intro": "Independent mountain settlements are shaped by rugged terrain, self-sufficiency and a close connection to nature.",
-    "overview": "Valtor’s Zeniths lead local communities and meet at the Summit of Zeniths. Natural resources and the demanding mountain environment help shape their culture.",
     "facts": [
+      {
+        "label": "Capital",
+        "value": "Ghoragorod"
+      },
+      {
+        "label": "Speaker",
+        "value": "Kjell Basalt"
+      },
+      {
+        "label": "Government",
+        "value": "More than 1,000 self-governing Zeniths"
+      },
       {
         "label": "Landscape",
         "value": "Mountain ranges"
       },
       {
-        "label": "Identity",
-        "value": "Self-sufficiency"
+        "label": "Main industry",
+        "value": "Mining"
       },
       {
-        "label": "Government / society",
-        "value": "Autonomous Zeniths"
+        "label": "Sacred mineral",
+        "value": "Crumarite"
       }
     ],
-    "flagAlt": "Flag of Valtor: rows of red and black triangles"
+    "flagAlt": "Flag of Valtor: rows of red and black triangles",
+    "subpages": [
+      {
+        "label": "Government",
+        "url": "/the-five-nations/valtor/valtor-government/"
+      }
+    ]
   },
   {
     "key": "lyrr",
@@ -60,19 +98,30 @@
     "description": "A forest kingdom of great technological power and strict social hierarchy. Its noble families rule above ground while the lowest caste, the Roots, struggle beneath it.",
     "card": "A forest kingdom of technology and strict hierarchy, ruled by ten powerful families.",
     "intro": "A forest kingdom of technology and strict hierarchy, ruled by ten powerful families.",
-    "overview": "Lyrr’s royal families preside over a stratified society. Its Roots occupy the lowest caste, while the kingdom pursues technological advancement and efficiency.",
     "facts": [
+      {
+        "label": "Capital",
+        "value": "Lyrr"
+      },
+      {
+        "label": "King",
+        "value": "Eirik Sylvan"
+      },
+      {
+        "label": "Government",
+        "value": "Absolute monarchy and ten ruling families"
+      },
       {
         "label": "Landscape",
         "value": "Dense forests"
       },
       {
-        "label": "Identity",
-        "value": "Power and hierarchy"
+        "label": "Main industries",
+        "value": "Metallurgy and materials science"
       },
       {
-        "label": "Government / society",
-        "value": "Monarchy and ten ruling families"
+        "label": "Founded",
+        "value": "1E 10T"
       }
     ],
     "subpages": [
@@ -83,16 +132,6 @@
       {
         "label": "Society",
         "url": "/the-five-nations/lyrr/lyrr-society/"
-      }
-    ],
-    "sections": [
-      {
-        "heading": "Government and society",
-        "text": "Lyrr’s monarchy and its major and minor noble families shape the kingdom’s political life.",
-        "link": {
-          "label": "Explore the ten families",
-          "url": "/the-five-nations/lyrr/lyrr-government/"
-        }
       }
     ],
     "flagAlt": "Flag of Lyrr: a gold sun with gold rays on forest green"
@@ -106,32 +145,43 @@
     "description": "Born out of rebellion against Lyrr, Arvan built its identity around independence, representative government and innovation.",
     "card": "A nation built through rebellion, pursuing independence and technological progress.",
     "intro": "A nation built through rebellion, pursuing independence and technological progress.",
-    "overview": "Arvan emerged from Lyrran rule. Its agricultural plains, cities and commercial networks support a representative government and a distinct national identity.",
     "facts": [
+      {
+        "label": "Capital",
+        "value": "Taren City"
+      },
+      {
+        "label": "Population",
+        "value": "187.5 million"
+      },
+      {
+        "label": "Prime Minister",
+        "value": "Emre Kaya"
+      },
+      {
+        "label": "Government",
+        "value": "Federal constitutional democracy of 17 regions"
+      },
       {
         "label": "Landscape",
         "value": "Fertile plains"
       },
       {
-        "label": "Identity",
-        "value": "Freedom and progress"
+        "label": "Independence",
+        "value": "2E 1154T"
+      }
+    ],
+    "flagAlt": "The Setting Sun flag of Arvan: a red half sun on navy, with a red stripe at the hoist",
+    "subpages": [
+      {
+        "label": "Government",
+        "url": "/the-five-nations/arvan/arvan-government/"
       },
       {
-        "label": "Government / society",
-        "value": "Federalized constitutional democracy"
+        "label": "Arvan history",
+        "url": "/the-five-nations/arvan/arvan-history/"
       }
-    ],
-    "sections": [
-      {
-        "heading": "Two flags",
-        "text": "The Setting Sun, red on navy, is the national flag. The Rising Sun, white on sky blue, represents the Arvan government.",
-        "image": {
-          "src": "/assets/flags/arvan-rising-sun.webp",
-          "alt": "The Rising Sun flag: a white half sun on sky blue, with a white stripe at the hoist"
-        }
-      }
-    ],
-    "flagAlt": "The Setting Sun flag of Arvan: a red half sun on navy, with a red stripe at the hoist"
+    ]
   },
   {
     "key": "xanth",
@@ -142,19 +192,22 @@
     "description": "On a desert island, a neural network called the Process links minds. Those who reject connection, the Delegation, preserve their traditions and individuality.",
     "card": "On a desert island, most citizens are connected to a neural network known as the Process. Others reject that connection.",
     "intro": "On a desert island, most citizens are connected to a neural network known as the Process. Others reject that connection.",
-    "overview": "The Process shapes the daily experience of Xanthean Individuals. The Delegation rejects neural connection and preserves the pre-Process traditions of Xanth.",
     "facts": [
+      {
+        "label": "Principal cities",
+        "value": "Neksus and Xanth City"
+      },
+      {
+        "label": "Connected to the Process",
+        "value": "About 90%"
+      },
+      {
+        "label": "Society",
+        "value": "The Individuals and the Delegation"
+      },
       {
         "label": "Landscape",
         "value": "Desert island"
-      },
-      {
-        "label": "Identity",
-        "value": "Connection and identity"
-      },
-      {
-        "label": "Government / society",
-        "value": "The Process and the Delegation; distinct communities"
       }
     ],
     "subpages": [
@@ -165,16 +218,6 @@
       {
         "label": "Xanthean Individuals",
         "url": "/the-five-nations/xanth/xi/"
-      }
-    ],
-    "sections": [
-      {
-        "heading": "The Xanthean Delegation",
-        "text": "The Delegation is a faction within Xanth, not a separate sixth nation. It rejects neural connection and seeks to preserve its culture.",
-        "link": {
-          "label": "Meet the Delegation",
-          "url": "/the-five-nations/xanth/xd/"
-        }
       }
     ]
   }

@@ -1,0 +1,4 @@
+{% set n = nations | byKey(parent or nation) %}{% set events = timeline | forNation(n.key) %}
+<h2 id="timeline">Timeline of {{ n.name }}</h2>
+<details class="reference history"><summary>{{ events.length }} dates in {{ n.name }}’s history</summary><dl>{% for e in events %}<div><dt>{{ e.date }}</dt><dd>{{ e.event }}</dd></div>{% endfor %}</dl></details>
+<p>See how these dates fit with the rest of the world on the <a href="/timeline/">shared timeline</a>.</p>

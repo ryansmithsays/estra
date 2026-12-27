@@ -7,7 +7,8 @@ Source for the new [planetestra.com](https://www.planetestra.com/), built with [
 | Path | What it is |
 |---|---|
 | `src/` | Pages (`.njk`) and tales (`.md`) |
-| `src/_data/nations.json` | Every fact and summary about the five nations, used on all pages |
+| `src/the-five-nations/` | The full text of each nation page and its subpages (`.md`). Their shared layout is `src/_includes/layouts/nation.njk` |
+| `src/_data/nations.json` | Short facts and summaries about the five nations, used on all pages |
 | `src/_data/timeline.json` | The public timeline |
 | `src/_data/map.json` | City list and the clickable nation names on the map |
 | `src/_data/redirects.json` | Old addresses and where they now lead |
@@ -33,6 +34,6 @@ npm run check    # checks links and house style in _site/
 
 ## Publishing
 
-Pushing to `main` builds the site and publishes it to the preview address, https://ryansmithsays.github.io/estra/. The preview asks search engines not to list it, because some pages still hold stand-in text. That stops once the site moves to planetestra.com.
+Pushing to `main` builds the site and publishes it to the preview address, https://ryansmithsays.github.io/estra/. The preview asks search engines not to list it. That stops once the site moves to planetestra.com.
 
 One-time setup: in the repo, **Settings → Pages → Source: GitHub Actions**.
